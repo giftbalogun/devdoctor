@@ -1,0 +1,6 @@
+timeout: 20s
+threads: 4
+user_agent: "DevDoctor/0.1.0"
+follow_redirects: true
+color: true
+proxy: ""

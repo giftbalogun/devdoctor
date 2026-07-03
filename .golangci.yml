@@ -1,0 +1,14 @@
+run:
+  timeout: 5m
+
+linters:
+  enable:
+    - gofmt
+    - goimports
+    - govet
+    - staticcheck
+    - ineffassign
+    - errcheck
+
+issues:
+  exclude-use-default: false
